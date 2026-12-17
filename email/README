@@ -1,0 +1,9 @@
+{
+  "provider": "beget",
+  "email": "you@example.com",
+  "password": "your-mailbox-password",
+  "mailbox": "INBOX",
+  "special_symbols": ["#", "!!!"]
+}
+
+## tested json format
